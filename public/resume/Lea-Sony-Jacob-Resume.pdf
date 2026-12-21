@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj<< /Type /Catalog /Pages 2 0 R >>endobj
+2 0 obj<< /Type /Pages /Kids [3 0 R] /Count 1 >>endobj
+3 0 obj<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources<< /Font<< /F1 5 0 R >> >> >>endobj
+4 0 obj<< /Length 720 >>stream
+BT
+/F1 16 Tf
+50 740 Td
+(Lea Sony Jacob) Tj
+0 -24 Td
+/F1 11 Tf
+(Aspiring Cloud, DevOps and MLOps Engineer) Tj
+0 -20 Td
+([YOUR.EMAIL@EXAMPLE.COM] | LinkedIn | GitHub | Dubai/UAE) Tj
+0 -28 Td
+/F1 12 Tf
+(PLACEHOLDER PDF - REPLACE BEFORE SHARING WITH RECRUITERS) Tj
+0 -20 Td
+/F1 10 Tf
+(1. Update placeholders in src/data/profile.ts and experience.ts) Tj
+0 -14 Td
+(2. Print /resume in the portfolio site or use docs/ATS_RESUME.md) Tj
+0 -14 Td
+(3. Export to PDF and overwrite this file:) Tj
+0 -14 Td
+(   public/resume/Lea-Sony-Jacob-Resume.pdf) Tj
+0 -28 Td
+(Summary: Integrated MCA graduate. AZ-900 completed. AZ-104 in progress.) Tj
+0 -14 Td
+(Skills: Azure, Linux, Git, Docker, GitHub Actions, Python, FastAPI,) Tj
+0 -14 Td
+(Prometheus, Grafana, MLflow, Bandit, pip-audit, Trivy.) Tj
+0 -14 Td
+(Projects: MLOps Churn Pipeline, SecureRelease CI, DevOps Production Lab,) Tj
+0 -14 Td
+(GitHub Actions CI/CD.) Tj
+0 -28 Td
+(This file exists so the Download Resume button is not a broken link.) Tj
+ET
+endstream
+endobj
+5 0 obj<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000266 00000 n 
+0000001040 00000 n 
+trailer<< /Size 6 /Root 1 0 R >>
+startxref
+1117
+%%EOF

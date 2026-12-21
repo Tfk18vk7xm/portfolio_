@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting…</title>
+    <script>
+      // GitHub Pages SPA fallback: send deep links back to index with path preserved.
+      sessionStorage.setItem('gh-pages-redirect', location.pathname + location.search + location.hash)
+      var segments = location.pathname.split('/').filter(Boolean)
+      // Project site: /repo/... → /repo/
+      var base = segments.length ? '/' + segments[0] + '/' : '/'
+      location.replace(base)
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to app…</p>
+  </body>
+</html>
